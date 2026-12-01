@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-ppap-check-hero-en-dark.webp">
-  <img src="docs/assets/dsh-ppap-check-hero-en-light.webp" width="100%" alt="dsh-ppap-check: the plugin name and its value lines on the left; on the right a PPAP submission register cover — part P-2026-001, a Level 3 stamp marked customer-set, and five element rows where Dimensional results has no submission record and PFMEA has no version; the footer reports 2 differences and 1 check not executed, with the verdict left to the reviewer">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-ppap-check/main/docs/assets/dsh-ppap-check-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-ppap-check/main/docs/assets/dsh-ppap-check-hero-en-light.webp" width="100%" alt="dsh-ppap-check: the plugin name and its value lines on the left; on the right a PPAP submission register cover — part P-2026-001, a Level 3 stamp marked customer-set, and five element rows where Dimensional results has no submission record and PFMEA has no version; the footer reports 2 differences and 1 check not executed, with the verdict left to the reviewer">
 </picture>
 
 # dsh-ppap-check
@@ -49,8 +49,8 @@ It does not decide whether PPAP may be approved, whether the level is right, or 
 - **What you get back**: a list of "which row, which column, what is missing, how to fix it"; every check that could not run is listed in `skipped` with its reason.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-ppap-check-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-ppap-check-flow-v5-light.svg" width="100%" alt="dsh-ppap-check structure: a PPAP submission register proof sheet — the header is checked by PP-004 while PP-005 cannot run because its value list is empty; three condition closures are drawn over the columns (required → submitted, submitted → date, controlled element → version); the empty cells in rows 2 and 4 are hatched and each finding sits in the page margin aligned with its row, carrying a row and field locator; the footer records the whole-column scans PP-006 and PP-007 as clean and splits issues[] (2) from skipped[] (1), with the verdict left to the reviewer">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-ppap-check/main/docs/assets/dsh-ppap-check-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-ppap-check/main/docs/assets/dsh-ppap-check-flow-v5-light.svg" width="100%" alt="dsh-ppap-check structure: a PPAP submission register proof sheet — the header is checked by PP-004 while PP-005 cannot run because its value list is empty; three condition closures are drawn over the columns (required → submitted, submitted → date, controlled element → version); the empty cells in rows 2 and 4 are hatched and each finding sits in the page margin aligned with its row, carrying a row and field locator; the footer records the whole-column scans PP-006 and PP-007 as clean and splits issues[] (2) from skipped[] (1), with the verdict left to the reviewer">
 </picture>
 
 ## Three-step setup
@@ -127,7 +127,7 @@ Every PerryLink plugin is listed in the built-in DSH Desktop market: **Market �
 
 ### Examples
 
-![dsh-ppap-check: real terminal run](docs/assets/dsh-ppap-check-demo.gif)
+![dsh-ppap-check: real terminal run](https://raw.githubusercontent.com/PerryLink/dsh-ppap-check/main/docs/assets/dsh-ppap-check-demo.gif)
 
 *Animated replay of a real run recorded in this repository.*
 

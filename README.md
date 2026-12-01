@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-ppap-check-hero-zh-dark.webp">
-  <img src="docs/assets/dsh-ppap-check-hero-zh-light.webp" width="100%" alt="dsh-ppap-check 配图：左列是插件名与价值句；右侧是一份 PPAP 提交要素清单的封面——零件号 P-2026-001 与顾客指定的 Level 3 印章，五行要素中「尺寸结果」缺提交记录、「PFMEA」缺版本，页脚写 2 条差异、1 条未执行，结论留给审核人">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-ppap-check/main/docs/assets/dsh-ppap-check-hero-zh-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-ppap-check/main/docs/assets/dsh-ppap-check-hero-zh-light.webp" width="100%" alt="dsh-ppap-check 配图：左列是插件名与价值句；右侧是一份 PPAP 提交要素清单的封面——零件号 P-2026-001 与顾客指定的 Level 3 印章，五行要素中「尺寸结果」缺提交记录、「PFMEA」缺版本，页脚写 2 条差异、1 条未执行，结论留给审核人">
 </picture>
 
 # dsh-ppap-check
@@ -40,7 +40,7 @@ dsh plugin --profile <name> add dsh-ppap-check
 
 ## 它是什么
 
-![dsh-ppap-check 真实终端运行](docs/assets/dsh-ppap-check-demo.gif)
+![dsh-ppap-check 真实终端运行](https://raw.githubusercontent.com/PerryLink/dsh-ppap-check/main/docs/assets/dsh-ppap-check-demo.gif)
 
 *本仓库一次真实运行的动图回放。*
 
@@ -53,8 +53,8 @@ dsh plugin --profile <name> add dsh-ppap-check
 - **它交什么**：一份「哪一行、哪一栏、差什么、怎么补」的清单；没能执行的检查逐条列入 `skipped` 并写明原因。
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-ppap-check-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-ppap-check-flow-v5-light.svg" width="100%" alt="dsh-ppap-check 结构图：一份 PPAP 提交要素清单作为清样页——表头由 PP-004 核对、PP-005 因 values 为空未执行；三条行内条件闭合画在表头上方（是否要求→是否提交、是否提交→提交日期、受控要素→版本）；第 2 行与第 4 行的空单元格以斜线标出，差异以页边批注按行对齐并带回行号与栏名；页脚注明整列扫描 PP-006、PP-007 本次无差异，并分成 issues[] 2 条与 skipped[] 1 条两条通道，结论留给审核人">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-ppap-check/main/docs/assets/dsh-ppap-check-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-ppap-check/main/docs/assets/dsh-ppap-check-flow-v5-light.svg" width="100%" alt="dsh-ppap-check 结构图：一份 PPAP 提交要素清单作为清样页——表头由 PP-004 核对、PP-005 因 values 为空未执行；三条行内条件闭合画在表头上方（是否要求→是否提交、是否提交→提交日期、受控要素→版本）；第 2 行与第 4 行的空单元格以斜线标出，差异以页边批注按行对齐并带回行号与栏名；页脚注明整列扫描 PP-006、PP-007 本次无差异，并分成 issues[] 2 条与 skipped[] 1 条两条通道，结论留给审核人">
 </picture>
 
 ## 三步上手

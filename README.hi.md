@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-ppap-check-hero-en-dark.webp">
-  <img src="docs/assets/dsh-ppap-check-hero-en-light.webp" width="100%" alt="dsh-ppap-check: बाईं ओर प्लगइन का नाम और मूल्य-पंक्तियाँ; दाईं ओर PPAP जमा-तत्व सूची का आवरण — पार्ट P-2026-001, ग्राहक-निर्धारित Level 3 की मोहर, और पाँच तत्व पंक्तियाँ जिनमें «Dimensional results» का जमा रिकॉर्ड नहीं है और «PFMEA» का संस्करण नहीं है; पाद में 2 अंतर और 1 जाँच अनिष्पादित, निर्णय समीक्षक के पास">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-ppap-check/main/docs/assets/dsh-ppap-check-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-ppap-check/main/docs/assets/dsh-ppap-check-hero-en-light.webp" width="100%" alt="dsh-ppap-check: बाईं ओर प्लगइन का नाम और मूल्य-पंक्तियाँ; दाईं ओर PPAP जमा-तत्व सूची का आवरण — पार्ट P-2026-001, ग्राहक-निर्धारित Level 3 की मोहर, और पाँच तत्व पंक्तियाँ जिनमें «Dimensional results» का जमा रिकॉर्ड नहीं है और «PFMEA» का संस्करण नहीं है; पाद में 2 अंतर और 1 जाँच अनिष्पादित, निर्णय समीक्षक के पास">
 </picture>
 
 # dsh-ppap-check
@@ -47,11 +47,11 @@ dsh plugin --profile <name> add dsh-ppap-check
 - **आपको क्या मिलता है**: «कौन-सी पंक्ति, कौन-सा कॉलम, क्या कमी है, कैसे सुधारें» की सूची; जो जाँच चल नहीं पाई वह `skipped` में कारण सहित दर्ज होती है।
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-ppap-check-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-ppap-check-flow-v5-light.svg" width="100%" alt="dsh-ppap-check संरचना: PPAP जमा-तत्व सूची की एक प्रूफ़ शीट — शीर्ष भाग PP-004 से जाँचा जाता है जबकि PP-005 नहीं चल सकता क्योंकि उसकी मान-सूची खाली है; कॉलमों के ऊपर तीन शर्त-बंदन (आवश्यक → जमा, जमा → तिथि, नियंत्रित तत्व → संस्करण) खींचे गए हैं; पंक्ति 2 और 4 की खाली कोशिकाएँ छायांकित हैं और हर अंतर अपनी पंक्ति के साथ हाशिये में लिखा है, पंक्ति और फ़ील्ड स्थान के साथ; पाद में पूर्ण-स्तंभ जाँच PP-006 और PP-007 बिना अंतर दर्ज हैं और issues[] (2) तथा skipped[] (1) अलग किए गए हैं, निर्णय समीक्षक के पास">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-ppap-check/main/docs/assets/dsh-ppap-check-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-ppap-check/main/docs/assets/dsh-ppap-check-flow-v5-light.svg" width="100%" alt="dsh-ppap-check संरचना: PPAP जमा-तत्व सूची की एक प्रूफ़ शीट — शीर्ष भाग PP-004 से जाँचा जाता है जबकि PP-005 नहीं चल सकता क्योंकि उसकी मान-सूची खाली है; कॉलमों के ऊपर तीन शर्त-बंदन (आवश्यक → जमा, जमा → तिथि, नियंत्रित तत्व → संस्करण) खींचे गए हैं; पंक्ति 2 और 4 की खाली कोशिकाएँ छायांकित हैं और हर अंतर अपनी पंक्ति के साथ हाशिये में लिखा है, पंक्ति और फ़ील्ड स्थान के साथ; पाद में पूर्ण-स्तंभ जाँच PP-006 और PP-007 बिना अंतर दर्ज हैं और issues[] (2) तथा skipped[] (1) अलग किए गए हैं, निर्णय समीक्षक के पास">
 </picture>
 
-![dsh-ppap-check का असली टर्मिनल रन](docs/assets/dsh-ppap-check-demo.gif)
+![dsh-ppap-check का असली टर्मिनल रन](https://raw.githubusercontent.com/PerryLink/dsh-ppap-check/main/docs/assets/dsh-ppap-check-demo.gif)
 
 *इस रिपॉज़िटरी में दर्ज असली रन का एनिमेटेड रीप्ले।*
 

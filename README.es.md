@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-ppap-check-hero-en-dark.webp">
-  <img src="docs/assets/dsh-ppap-check-hero-en-light.webp" width="100%" alt="dsh-ppap-check: a la izquierda el nombre del plugin y sus frases de valor; a la derecha, la portada de una lista de elementos de presentación del PPAP — pieza P-2026-001, sello Level 3 marcado como fijado por el cliente y cinco filas en las que «Dimensional results» no tiene registro de presentación y «PFMEA» no tiene revisión; el pie indica 2 diferencias y 1 comprobación no ejecutada, con el veredicto en manos del revisor">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-ppap-check/main/docs/assets/dsh-ppap-check-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-ppap-check/main/docs/assets/dsh-ppap-check-hero-en-light.webp" width="100%" alt="dsh-ppap-check: a la izquierda el nombre del plugin y sus frases de valor; a la derecha, la portada de una lista de elementos de presentación del PPAP — pieza P-2026-001, sello Level 3 marcado como fijado por el cliente y cinco filas en las que «Dimensional results» no tiene registro de presentación y «PFMEA» no tiene revisión; el pie indica 2 diferencias y 1 comprobación no ejecutada, con el veredicto en manos del revisor">
 </picture>
 
 # dsh-ppap-check
@@ -47,11 +47,11 @@ No decide si el PPAP puede aprobarse, si el nivel es el correcto ni si el conten
 - **Qué recibe**: una lista de «qué fila, qué columna, qué falta, cómo corregirlo»; cada comprobación que no pudo ejecutarse aparece en `skipped` con su motivo.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-ppap-check-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-ppap-check-flow-v5-light.svg" width="100%" alt="dsh-ppap-check, estructura: una hoja de prueba de la lista de elementos de presentación del PPAP — la cabecera la comprueba PP-004 mientras PP-005 no puede ejecutarse porque su lista de valores está vacía; tres cierres condicionales se dibujan sobre las columnas (requerido → presentado, presentado → fecha, elemento controlado → revisión); las celdas vacías de las filas 2 y 4 van rayadas y cada hallazgo se anota en el margen alineado con su fila, con localizador de fila y campo; el pie registra los escaneos de columna PP-006 y PP-007 sin diferencias y separa issues[] (2) de skipped[] (1), con el veredicto en manos del revisor">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-ppap-check/main/docs/assets/dsh-ppap-check-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-ppap-check/main/docs/assets/dsh-ppap-check-flow-v5-light.svg" width="100%" alt="dsh-ppap-check, estructura: una hoja de prueba de la lista de elementos de presentación del PPAP — la cabecera la comprueba PP-004 mientras PP-005 no puede ejecutarse porque su lista de valores está vacía; tres cierres condicionales se dibujan sobre las columnas (requerido → presentado, presentado → fecha, elemento controlado → revisión); las celdas vacías de las filas 2 y 4 van rayadas y cada hallazgo se anota en el margen alineado con su fila, con localizador de fila y campo; el pie registra los escaneos de columna PP-006 y PP-007 sin diferencias y separa issues[] (2) de skipped[] (1), con el veredicto en manos del revisor">
 </picture>
 
-![dsh-ppap-check: ejecución real de terminal](docs/assets/dsh-ppap-check-demo.gif)
+![dsh-ppap-check: ejecución real de terminal](https://raw.githubusercontent.com/PerryLink/dsh-ppap-check/main/docs/assets/dsh-ppap-check-demo.gif)
 
 *Repetición animada de una ejecución real registrada en este repositorio.*
 
