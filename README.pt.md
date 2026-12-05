@@ -11,7 +11,7 @@
 
 Um plugin verificador só de dados para o DeepSeek Harness: lê uma lista de elementos de submissão do PPAP (o cabeçalho da peça mais uma linha por elemento), aplica o pacote de regras versionado que traz consigo (PP-001..PP-007) e apenas lista as diferenças que consegue apontar dentro do material — nunca um veredito de conformidade, nunca uma atribuição de responsabilidade.
 
-Última verificação: DeepSeek Harness `dsh-v0.2.3-alpha.1` (2026-11-22).
+Última verificação: DeepSeek Harness `dsh-v0.2.3-alpha.4` (2026-12-05).
 
 [Instalar](#instalação-em-três-passos) · [Configuração](#configuração) · [FAQ](#faq) · [简体中文](README.md) · [English](README.en.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
 
