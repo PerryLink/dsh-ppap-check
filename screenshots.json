@@ -3,7 +3,7 @@
     "path": "docs/assets/dsh-ppap-check-hero.png",
     "kind": "hero",
     "alt": "dsh-ppap-check terminal output",
-    "caption": "Real dsh-ppap-check checker output; 31 tests passed."
+    "caption": "Real dsh-ppap-check checker output; full test suite passed."
   },
   {
     "path": "docs/assets/dsh-ppap-check-demo.gif",
