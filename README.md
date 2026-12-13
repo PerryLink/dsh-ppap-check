@@ -7,7 +7,7 @@
 
 # dsh-ppap-check
 
-当前版本 `0.2.17`。
+当前版本 `0.2.18`。
 
 **核对 PPAP 提交要素清单的齐备与自洽——输出「哪一行、哪一栏、差什么」的清单，结论留给审核人。**
 
@@ -40,9 +40,9 @@ dsh plugin --profile <name> add dsh-ppap-check
 
 ## 它是什么
 
-![dsh-ppap-check 真实终端运行](https://raw.githubusercontent.com/PerryLink/dsh-ppap-check/main/docs/assets/dsh-ppap-check-demo.gif)
+![dsh-ppap-check 终端输出示意渲染](https://raw.githubusercontent.com/PerryLink/dsh-ppap-check/main/docs/assets/dsh-ppap-check-demo.gif)
 
-*本仓库一次真实运行的动图回放。*
+*示意动图（Illustrative mockup）：由本仓库真实命令输出渲染的示意帧，不是真实截图。*
 
 `dsh-ppap-check` 读取一份 PPAP 提交要素清单——表头加每个要素一行——核对这份清单自身能被机械核对的部分：顾客要求的要素是否留下提交记录、已提交的要素是否填写提交日期、受控要素（设计记录、FMEA、控制计划、过程流程图、尺寸结果、测量系统分析）是否填写版本、清单是否写明零件号与提交等级、要素序号是否唯一、要素栏是否残留模板占位符。
 

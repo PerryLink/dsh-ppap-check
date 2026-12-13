@@ -3,12 +3,14 @@
     "path": "docs/assets/dsh-ppap-check-hero.png",
     "kind": "hero",
     "alt": "dsh-ppap-check terminal output",
-    "caption": "Real dsh-ppap-check checker output; full test suite passed."
+    "caption": "Illustrative mockup: rendered from dsh-ppap-check checker output; full test suite passed.",
+    "illustrative": true
   },
   {
     "path": "docs/assets/dsh-ppap-check-demo.gif",
     "kind": "demo",
     "alt": "Animated dsh-ppap-check terminal session",
-    "caption": "The same run, assembled line by line."
+    "caption": "Illustrative mockup: The same run, assembled line by line.",
+    "illustrative": true
   }
 ]
