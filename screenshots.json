@@ -12,5 +12,37 @@
     "alt": "Animated dsh-ppap-check terminal session",
     "caption": "Illustrative mockup: The same run, assembled line by line.",
     "illustrative": true
+  },
+  {
+    "path": "docs/assets/dsh-ppap-check-tool-card-2026-12-13.png",
+    "kind": "tool-result-card",
+    "alt": "dsh-ppap-check real tool-result card: the ppap_check call expanded in the DeepSeek Harness Web UI, showing its input arguments and the tool's real PPAP submission-element check report (totals: 0 errors · 1 warning · 0 references; PP-001 row 2 has required 是 but no submitted value; 1 further check was not run)",
+    "caption": "Real screenshot: the DSH v0.3.0-rc.1 Web UI rendering the ppap_check tool result from a fixture session built with the plugin's real output on samples/quickstart/input/PP-001-unsafe.json (1 warning: PP-001 row 2 is marked required but has no submitted value; 1 check skipped as the rule needs a customer-set value). Not a mockup.",
+    "real": true,
+    "dsh_version": "dsh-v0.3.0-rc.1",
+    "captured_at": "2026-12-13T13:19:28.078Z",
+    "viewport": "1440x900",
+    "session_fixture": "00-live/fleet-2026-12-13/assets/toolview-capture/fixtures-q/toolview-ppap-check-20261213/session.v4.jsonl",
+    "session_id": "toolview-ppap-check-20261213",
+    "generation_command": "DSH_HOME=<isolated> dsh web --no-open --port <p>  # then node fixtures-q/scripts/capture-real-q.mjs <token-url-file> toolview-ppap-check-20261213 ppap_check docs/assets/dsh-ppap-check-tool-card-2026-12-13.png capture-facts.json",
+    "selectors": {
+      "tool_card": "[data-tool=\"ppap_check\"]",
+      "card_state_ok": "[data-tool=\"ppap_check\"][data-state=\"ok\"]",
+      "expand_turn_process": "button[data-turn-process]",
+      "expand_tool_group": "button[data-process-activity=\"tools\"]",
+      "expand_card": "[data-tool=\"ppap_check\"] [data-disclosure-row]"
+    },
+    "assertions": [
+      "the fixture session declares exactly 1 tool call; the capture targets its single [data-tool=\"ppap_check\"] card",
+      "card data-state == \"ok\" (data-variant \"others\")",
+      "card innerText contains \"ppap_check\" and the absolute sample path",
+      "output section is the tool's real render() text, starting with \"# dsh-ppap-check 检查结果\"",
+      "output contains \"统计：错误 0 · 提示 1 · 参考 0\", \"## 差异明细\" and \"### warn（1 条）\"",
+      "output contains \"`PP-001` [第2行 · 字段 required] 第 2 行「required」为「是」，但缺 submitted\"",
+      "output contains the 未执行的检查 section (\"`PP-005`\") and the disclaimer",
+      "zero page errors; viewport 1440x900; PNG ≤ 400 KB"
+    ],
+    "image_sha256": "5e9794752dcd938747d2af98d8b254271f5e33ea9e2b29884ac5ee3423a05458",
+    "image_bytes": 101664
   }
 ]

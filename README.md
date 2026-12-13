@@ -1,13 +1,12 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-ppap-check/main/docs/assets/dsh-ppap-check-hero-zh-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-ppap-check/main/docs/assets/dsh-ppap-check-hero-zh-light.webp" width="100%" alt="dsh-ppap-check 配图：左列是插件名与价值句；右侧是一份 PPAP 提交要素清单的封面——零件号 P-2026-001 与顾客指定的 Level 3 印章，五行要素中「尺寸结果」缺提交记录、「PFMEA」缺版本，页脚写 2 条差异、1 条未执行，结论留给审核人">
-</picture>
+<img src="https://raw.githubusercontent.com/PerryLink/dsh-ppap-check/main/docs/assets/dsh-ppap-check-tool-card-2026-12-13.png" width="100%" alt="dsh-ppap-check 真实工具结果卡片：DeepSeek Harness Web UI 中 ppap_check 工具调用展开后的输入参数与工具真实返回的PPAP 提交要素核对报告（统计：错误 0 · 提示 1 · 参考 0；PP-001 第 2 行「required」为「是」但缺 submitted；另有 1 项检查未执行）">
+
+<sub>真实截图（2026-12-13，DSH <code>dsh-v0.3.0-rc.1</code>）：Web UI 对 <code>ppap_check</code> 工具结果的真实渲染——PPAP 提交要素核对报告（统计：错误 0 · 提示 1 · 参考 0；PP-001 第 2 行「required」为「是」但缺 submitted；另有 1 项检查未执行）。会话由真实工具输出构造成 fixture，再交给宿主读取与渲染，非示意图。</sub>
 
 # dsh-ppap-check
 
-当前版本 `0.2.19`。
+当前版本 `0.2.20`。
 
 **核对 PPAP 提交要素清单的齐备与自洽——输出「哪一行、哪一栏、差什么」的清单，结论留给审核人。**
 
@@ -335,6 +334,8 @@ pnpm pack                                           # 发布 tarball
 node samples/quickstart/run.mjs --json
 # => {"tool":"ppap_check","issueCount":1,"summary":{"error":0,"warn":1,"info":0},"skippedCount":1}
 ```
+
+README 的 hero 已换成**真实工具结果截图** `docs/assets/dsh-ppap-check-tool-card-2026-12-13.png`：工具在 `samples/quickstart` 自带样例上的真实输出经 `make-session.mjs` 构造成宿主校验通过的 v4 会话 fixture，再由隔离 `DSH_HOME` 中的 DSH v0.3.0-rc.1 Web UI 渲染并用 Playwright 截图（2026-12-13；采集管线见 [`00-live/fleet-2026-12-13/assets/toolview-capture/README.md`](https://github.com/PerryLink/deepseek-community-hub/blob/main/00-live/fleet-2026-12-13/assets/toolview-capture/README.md)）。程序生成的旧 hero、流程图与演示图保留在 `docs/assets/` 供外链使用。
 
 样例输入在 `samples/quickstart/input/`，期望输出在 `samples/quickstart/expected/result.json`，截图见 `docs/assets/quickstart.png`。README 配图由 [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) 程序化生成（Pillow 画 hero、手写 SVG 画结构图），可重复执行；旧的单版流程图与演示图保留在 `docs/assets/` 供外链使用，README 只引用新生成的 hero 四版与结构图双版。
 

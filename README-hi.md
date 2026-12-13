@@ -1,13 +1,12 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-ppap-check/main/docs/assets/dsh-ppap-check-hero-en-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-ppap-check/main/docs/assets/dsh-ppap-check-hero-en-light.webp" width="100%" alt="dsh-ppap-check: बाईं ओर प्लगइन का नाम और मूल्य-पंक्तियाँ; दाईं ओर PPAP जमा-तत्व सूची का आवरण — पार्ट P-2026-001, ग्राहक-निर्धारित Level 3 की मोहर, और पाँच तत्व पंक्तियाँ जिनमें «Dimensional results» का जमा रिकॉर्ड नहीं है और «PFMEA» का संस्करण नहीं है; पाद में 2 अंतर और 1 जाँच अनिष्पादित, निर्णय समीक्षक के पास">
-</picture>
+<img src="https://raw.githubusercontent.com/PerryLink/dsh-ppap-check/main/docs/assets/dsh-ppap-check-tool-card-2026-12-13.png" width="100%" alt="dsh-ppap-check का वास्तविक टूल-परिणाम कार्ड: DeepSeek Harness Web UI में ppap_check कॉल खुला हुआ, उसके इनपुट आर्ग्युमेंट और PPAP प्रस्तुति-तत्व जाँच रिपोर्ट (कुल: 0 त्रुटि · 1 चेतावनी · 0 संदर्भ; PP-001 पंक्ति 2 में required 是 है पर submitted नहीं; 1 और जाँच नहीं चली)">
+
+<sub>वास्तविक स्क्रीनशॉट (2026-12-13, DSH <code>dsh-v0.3.0-rc.1</code>): <code>ppap_check</code> टूल-परिणाम का Web UI रेंडर — PPAP प्रस्तुति-तत्व जाँच रिपोर्ट (कुल: 0 त्रुटि · 1 चेतावनी · 0 संदर्भ; PP-001 पंक्ति 2 में required 是 है पर submitted नहीं; 1 और जाँच नहीं चली)। सत्र वास्तविक टूल-आउटपुट से बनाए fixture से लोड हुआ, कोई mockup नहीं।</sub>
 
 # dsh-ppap-check
 
-वर्तमान संस्करण `0.2.19`।
+वर्तमान संस्करण `0.2.20`।
 
 **PPAP जमा-तत्व सूची की पूर्णता और आंतरिक संगति की जाँच करता है — आपको मिलती है «कौन-सी पंक्ति, कौन-सा कॉलम, क्या कमी है» की सूची; निर्णय समीक्षक के पास रहता है।**
 
@@ -335,6 +334,8 @@ pnpm pack                                           # प्रकाशित t
 node samples/quickstart/run.mjs --json
 # => {"tool":"ppap_check","issueCount":1,"summary":{"error":0,"warn":1,"info":0},"skippedCount":1}
 ```
+
+README का hero अब **वास्तविक टूल-परिणाम स्क्रीनशॉट** है, `docs/assets/dsh-ppap-check-tool-card-2026-12-13.png`: शामिल `samples/quickstart` नमूने पर टूल का वास्तविक आउटपुट `make-session.mjs` से होस्ट द्वारा सत्यापित v4 सत्र fixture बनाया गया, अलग `DSH_HOME` में DSH v0.3.0-rc.1 Web UI ने उसे रेंडर किया और Playwright से स्क्रीनशॉट लिया गया (2026-12-13; कैप्चर पाइपलाइन: [`00-live/fleet-2026-12-13/assets/toolview-capture/README.md`](https://github.com/PerryLink/deepseek-community-hub/blob/main/00-live/fleet-2026-12-13/assets/toolview-capture/README.md))। पुराने प्रोग्रामेटिक hero, फ़्लो डायग्राम और डेमो चित्र बाहरी लिंक के लिए `docs/assets/` में बने रहते हैं।
 
 नमूना इनपुट `samples/quickstart/input/` में, अपेक्षित आउटपुट `samples/quickstart/expected/result.json` में, और स्क्रीनशॉट `docs/assets/quickstart.png` में है। README की छवियाँ [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) से प्रोग्रामेटिक रूप में बनती हैं (hero के लिए Pillow, संरचना चित्र के लिए हाथ से लिखा SVG) और स्क्रिप्ट दोबारा चलाई जा सकती है; पुराना एकल-स्किन फ़्लो चित्र और डेमो छवियाँ बाहरी लिंक के लिए `docs/assets/` में बनी रहती हैं, जबकि README केवल नए चार hero रूपों और संरचना चित्र की हल्की/गहरी जोड़ी को संदर्भित करते हैं।
 

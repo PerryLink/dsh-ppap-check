@@ -1,13 +1,12 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-ppap-check/main/docs/assets/dsh-ppap-check-hero-en-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-ppap-check/main/docs/assets/dsh-ppap-check-hero-en-light.webp" width="100%" alt="dsh-ppap-check: à esquerda o nome do plugin e as suas frases de valor; à direita, a capa de uma lista de elementos de submissão do PPAP — peça P-2026-001, selo Level 3 marcado como definido pelo cliente e cinco linhas em que «Dimensional results» não tem registo de submissão e «PFMEA» não tem revisão; o rodapé indica 2 diferenças e 1 verificação não executada, com o veredito entregue ao revisor">
-</picture>
+<img src="https://raw.githubusercontent.com/PerryLink/dsh-ppap-check/main/docs/assets/dsh-ppap-check-tool-card-2026-12-13.png" width="100%" alt="Cartão real do resultado de dsh-ppap-check: a chamada ppap_check expandida na interface web do DeepSeek Harness, com os argumentos de entrada e o relatório de verificação de elementos do PPAP (totais: 0 erros · 1 aviso · 0 referências; PP-001 linha 2 tem required 是 mas sem submitted; 1 verificação adicional não correu)">
+
+<sub>Captura real (2026-12-13, DSH <code>dsh-v0.3.0-rc.1</code>): renderização da interface web do resultado de <code>ppap_check</code> — relatório de verificação de elementos do PPAP (totais: 0 erros · 1 aviso · 0 referências; PP-001 linha 2 tem required 是 mas sem submitted; 1 verificação adicional não correu). A sessão é um fixture construído a partir da saída real da ferramenta e carregado pelo host, não um mockup.</sub>
 
 # dsh-ppap-check
 
-Versão atual `0.2.19`。
+Versão atual `0.2.20`。
 
 **Verifica a completude e a coerência interna de uma lista de elementos de submissão do PPAP — obtém uma lista de que linha, que coluna e o que falta; o veredito fica com o revisor.**
 
@@ -335,6 +334,8 @@ O plugin é **só de dados**: `src/model.ts` declara a forma da tabela, o kit pa
 node samples/quickstart/run.mjs --json
 # => {"tool":"ppap_check","issueCount":1,"summary":{"error":0,"warn":1,"info":0},"skippedCount":1}
 ```
+
+O hero do README é agora uma **captura real do cartão de resultado da ferramenta**, `docs/assets/dsh-ppap-check-tool-card-2026-12-13.png`: a saída real da ferramenta sobre a amostra incluída em `samples/quickstart` foi transformada por `make-session.mjs` numa sessão fixture v4 validada pelo host, renderizada pela interface web do DSH v0.3.0-rc.1 num `DSH_HOME` isolado e capturada com Playwright (2026-12-13; pipeline de captura: [`00-live/fleet-2026-12-13/assets/toolview-capture/README.md`](https://github.com/PerryLink/deepseek-community-hub/blob/main/00-live/fleet-2026-12-13/assets/toolview-capture/README.md)). Os banners hero antigos gerados, o diagrama de fluxo e as imagens de demonstração permanecem em `docs/assets/` para ligações externas.
 
 A entrada da amostra vive em `samples/quickstart/input/`, a saída esperada em `samples/quickstart/expected/result.json` e uma captura de ecrã em `docs/assets/quickstart.png`. As imagens do README são geradas programaticamente por [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) (Pillow para o hero, SVG escrito à mão para o diagrama de estrutura) e o script pode ser reexecutado; o diagrama de fluxo antigo de uma só pele e as imagens de demonstração ficam em `docs/assets/` para ligações externas, enquanto os README só referenciam as quatro variantes novas do hero e o par claro/escuro do diagrama.
 
