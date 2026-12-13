@@ -285,6 +285,15 @@ Não. O plugin não usa a rede, não chama qualquer modelo, apenas lê o materia
 - **`check` informa `manifest-peers` como falha.** O verificador estático compara contra uma faixa de peers fixada no código, anterior à linha 0.2. O runtime impõe a compatibilidade na instalação, pelo que a faixa declarada é a correta; é um problema conhecido a montante em `dsh-plugin-dev`.
 - **As horas parecem deslocadas.** Toda a aritmética é de relógio local sobre as cadeias fornecidas, sem conversão de fuso horário.
 
+## O que ele não faz
+
+- **Não decide se um PPAP pode ser aprovado.** O relatório apenas enumera as diferenças que consegue apontar dentro da lista; não julga se o nível de submissão está correto nem se o conteúdo dos elementos satisfaz o cliente, e não emite parecer de conformidade. A conclusão fica com o revisor, e todo relatório traz aviso de isenção.
+- **Não traz nenhum mapeamento entre nível e elementos.** Quais elementos devem ser submetidos depende do nível de submissão (Level 1–5) definido pelo cliente, então `PP-001` lê a coluna de requerido da própria lista e não uma lista embutida; o vocabulário de níveis de `PP-005` vem vazio e se reporta em `skipped` até ser configurado.
+- **Não acessa a rede, não chama modelo nem envia o material.** Toda a verificação acontece na sua máquina (ESM puro, sem código nativo, sem requisições de rede nem telemetria); a ferramenta só lê o material, e o original nunca é modificado.
+- **Não reivindica citações que não tem.** O manual AIAG PPAP é uma publicação comercial cujo texto das cláusulas não pôde ser obtido desta vez, então o `excerpt` de cada regra declara essa lacuna em palavras claras, todas as regras ficam limitadas a `warn`/`info` e marcadas `derived-from-principle`, e nenhuma paráfrase é apresentada como citação até o texto real ser obtido.
+- **Não julga as datas, as versões nem o conteúdo em si.** `PP-002` só verifica se a coluna de data de submissão está preenchida, não se a data cai dentro do cronograma do projeto do cliente; `PP-003` só verifica se a coluna de versão está preenchida, não se a versão está correta ou é a mais recente; se o conteúdo submetido está em conformidade também fica fora do escopo.
+- **Lê apenas as posições que declara.** `PP-004` lê `partNo` e `level` somente do cabeçalho e nunca os procura nas linhas de elementos; a entrada é apenas listas JSON/YAML (cabeçalho mais uma linha por elemento), sem Excel/Word/PDF nem OCR — converta antes o Excel.
+
 ## Compatibilidade
 
 | Superfície | Estado |

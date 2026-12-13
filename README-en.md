@@ -7,7 +7,7 @@
 
 # dsh-ppap-check
 
-Current version `0.2.18`.
+Current version `0.2.19`.
 
 **Check a PPAP submission-element checklist for completeness and internal consistency — you get a list of which row, which column, and what to fix; the verdict stays with the reviewer.**
 
@@ -286,6 +286,15 @@ No. The plugin does not use the network, does not call a model, only reads the m
 - **`dsh plugin add` refuses the package as incompatible.** The peer range covers `0.1.x` and `0.2.x`; if your runtime sits outside it, grant an explicit exemption: `dsh plugin --profile <name> allow-version dsh-ppap-check@0.1.0 --dsh-version <runtime> --accept-risk`
 - **`check` reports `manifest-peers` as failed.** The static checker compares against a hard-coded peer range that predates the 0.2 line. The runtime enforces peer compatibility at install time, so the declared range is the correct one; this is a known upstream issue in `dsh-plugin-dev`.
 - **Times look shifted.** All arithmetic is wall-clock on the input strings, with no timezone conversion.
+
+## What it does not do
+
+- **It does not decide whether PPAP can be approved.** The report lists only the differences it can point to inside the checklist; it does not judge whether the submission level is correct or whether element content satisfies the customer, and it issues no compliance verdict. The conclusion stays with the reviewer, and every report carries a disclaimer.
+- **It carries no level-to-element mapping.** Which elements must be submitted depends on the submission level (Level 1–5) the customer assigns, so `PP-001` reads the checklist's own required column rather than any built-in list; `PP-005`'s level vocabulary ships empty and reports itself in `skipped` until configured.
+- **It does not go online, call a model, or upload the material.** All checking happens on this machine (pure ESM, no native code, no network requests, no telemetry); the tool only reads the material, and the original is never modified.
+- **It does not claim quotations it does not have.** The AIAG PPAP manual is a commercial publication whose clause text could not be obtained this time, so every rule's `excerpt` states that gap in plain words, all rules are capped at `warn`/`info` and marked `derived-from-principle`, and no paraphrase is dressed up as a quotation until the real text is obtained.
+- **It does not judge the dates, the versions, or the content themselves.** `PP-002` only checks whether the submission-date column is filled in, not whether the date falls inside the customer's project schedule; `PP-003` only checks whether the version column is filled in, not whether the version is correct or current; whether submitted element content conforms is likewise out of scope.
+- **It reads only the positions it declares.** `PP-004` reads `partNo` and `level` from the header only and never searches the element rows for them; input is JSON/YAML checklists only (header plus one row per element), with no Excel/Word/PDF and no OCR — convert Excel first.
 
 ## Compatibility
 

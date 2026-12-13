@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+## [0.2.19] - 2026-12-13
+
+### Changed
+
+- README: add an explicit boundary section (`## 它不做什么` / `## What it does not do` / `## Lo que no hace` / `## O que ele não faz` / `## यह क्या नहीं करता`) in all five languages — no PPAP approval verdict, no level-to-element mapping, no network access or model calls, the source material stays read-only, no quotations claimed beyond what the rules can prove, no judgment of dates, versions or element content, and JSON/YAML checklists only without OCR. No code/API change.
+
 ## [0.2.18] - 2026-12-13
 
 ### Changed
