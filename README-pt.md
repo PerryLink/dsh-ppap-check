@@ -7,6 +7,8 @@
 
 # dsh-ppap-check
 
+Versão atual `0.2.19`。
+
 **Verifica a completude e a coerência interna de uma lista de elementos de submissão do PPAP — obtém uma lista de que linha, que coluna e o que falta; o veredito fica com o revisor.**
 
 Um plugin verificador só de dados para o DeepSeek Harness: lê uma lista de elementos de submissão do PPAP (o cabeçalho da peça mais uma linha por elemento), aplica o pacote de regras versionado que traz consigo (PP-001..PP-007) e apenas lista as diferenças que consegue apontar dentro do material — nunca um veredito de conformidade, nunca uma atribuição de responsabilidade.
