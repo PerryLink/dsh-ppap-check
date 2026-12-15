@@ -6,7 +6,7 @@
 
 # dsh-ppap-check
 
-Current version `0.2.20`.
+Current version `0.2.21`.
 
 **Check a PPAP submission-element checklist for completeness and internal consistency — you get a list of which row, which column, and what to fix; the verdict stays with the reviewer.**
 
