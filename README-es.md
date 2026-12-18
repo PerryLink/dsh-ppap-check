@@ -6,13 +6,13 @@
 
 # dsh-ppap-check
 
-Versión actual `0.2.21`。
+Versión actual `0.2.22`。
 
 **Comprueba la completitud y la coherencia interna de una lista de elementos de presentación del PPAP: obtienes una lista de qué fila, qué columna y qué falta; el veredicto queda en manos del revisor.**
 
 Un plugin verificador de solo datos para DeepSeek Harness: lee una lista de elementos de presentación del PPAP (la cabecera de la pieza más una fila por elemento), aplica el paquete de reglas versionado que incluye (PP-001..PP-007) y solo enumera las diferencias que puede señalar dentro del material — nunca un veredicto de cumplimiento, nunca una atribución de responsabilidad.
 
-Última verificación: DeepSeek Harness `dsh-v0.3.0-rc.1` (2026-12-12).
+Última verificación: DeepSeek Harness `dsh-v0.3.0-rc.4` (2026-12-18).
 
 [Instalar](#instalación-en-tres-pasos) · [Configuración](#configuración) · [FAQ](#faq) · [简体中文](README.md) · [English](README-en.md) · [Español](README-es.md) · [Português](README-pt.md) · [हिन्दी](README-hi.md)
 
