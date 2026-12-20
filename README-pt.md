@@ -6,7 +6,7 @@
 
 # dsh-ppap-check
 
-Versão atual `0.2.22`。
+Versão atual `0.2.23`。
 
 **Verifica a completude e a coerência interna de uma lista de elementos de submissão do PPAP — obtém uma lista de que linha, que coluna e o que falta; o veredito fica com o revisor.**
 
