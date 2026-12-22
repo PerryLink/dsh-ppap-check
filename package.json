@@ -1,7 +1,7 @@
 {
   "name": "dsh-ppap-check",
   "version": "0.2.24",
-  "description": "PPAP 提交要素齐备性核对（按公开的 PPAP 手册与提交等级核对要素齐备与版本填写，仅提示差异，不作出定性结论）",
+  "description": "DeepSeek Harness PPAP 提交要素离线核对插件，按清单要求核查提交日期、受控文件版本、表头编号与模板占位符",
   "type": "module",
   "main": "lib/index.mjs",
   "types": "lib/index.d.mts",
@@ -26,6 +26,7 @@
     "rules",
     "CHANGELOG.md",
     "SECURITY.md",
+    "docs/*.md",
     "docs/assets/quickstart.png",
     "docs/assets/dsh-ppap-check-tool-card-2026-12-13.png",
     "samples",
@@ -67,10 +68,12 @@
   },
   "keywords": [
     "deepseek-harness",
-    "dsh",
     "dsh-plugin",
     "cordis",
-    "ppap"
+    "ppap",
+    "automotive-quality",
+    "apqp",
+    "offline"
   ],
   "author": {
     "name": "PerryLink"
