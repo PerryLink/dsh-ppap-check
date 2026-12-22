@@ -1,6 +1,6 @@
 {
   "name": "dsh-ppap-check",
-  "version": "0.2.24",
+  "version": "0.2.25",
   "description": "DeepSeek Harness PPAP 提交要素离线核对插件，按清单要求核查提交日期、受控文件版本、表头编号与模板占位符",
   "type": "module",
   "main": "lib/index.mjs",
