@@ -68,7 +68,7 @@ La herramienta `ppap_check` recibe `file` o `material` y evalúa el conjunto de 
 
 ## Compatibilidad
 
-- DeepSeek Harness (DSH): `>=0.3.0-rc.4 <0.4.0-0`
+- DeepSeek Harness (DSH): `>=0.4.0-alpha.1 <0.5.0-0`
 - Node.js: `>=24.9.0 <25`
 - Gestor de paquetes: `pnpm@11.7.0`
 
