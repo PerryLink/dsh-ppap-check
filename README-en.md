@@ -28,6 +28,13 @@ DeepSeek Harness `>=0.4.0-alpha.1 <0.5.0-0` · Node `>=24.9.0 <25` · Offline lo
 dsh plugin --profile <name> add dsh-ppap-check
 ```
 
+### Try this first after install
+
+> 用自带样例跑一次这项检查，告诉我发现了几条问题、分别是什么级别。
+
+*(Bundled sample: `samples/quickstart/input/PP-001-unsafe.json`)*
+
+
 2. Run the bundled sample (`samples/quickstart/input/PP-001-unsafe.json`) in chat, or execute the local verification script:
 
 ```bash
@@ -35,6 +42,8 @@ node samples/quickstart/run.mjs
 ```
 
 Expected output on the sample: `1 issue(s) — error 0, warn 1, info 0` and `skipped: 1`.
+
+**First-run chat prompt:** *"Check `samples/quickstart/input/PP-001-unsafe.json` with `dsh-ppap-check` for missing required elements, submission dates, and controlled document revisions."*
 
 ![Quickstart verification output](docs/assets/quickstart.png)
 

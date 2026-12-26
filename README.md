@@ -28,6 +28,13 @@ DeepSeek Harness `>=0.4.0-alpha.1 <0.5.0-0` · Node `>=24.9.0 <25` · 纯离线�
 dsh plugin --profile <name> add dsh-ppap-check
 ```
 
+### 装完后第一句试试
+
+> 用自带样例跑一次这项检查，告诉我发现了几条问题、分别是什么级别。
+
+*(自带样例路径：`samples/quickstart/input/PP-001-unsafe.json`，零准备直接可测)*
+
+
 2. 在对话中运行自带样例（`samples/quickstart/input/PP-001-unsafe.json`），或在仓库根目录执行本地脚本快速验证：
 
 ```bash
@@ -35,6 +42,8 @@ node samples/quickstart/run.mjs
 ```
 
 样例核对预期输出 `1 issue(s) — error 0, warn 1, info 0` 与 `skipped: 1`。
+
+**首跑对话示例**：*「用 `dsh-ppap-check` 核验 `samples/quickstart/input/PP-001-unsafe.json`，检查要求要素的提交状态、提交日期与受控文件版本号。」*
 
 ![快速上手运行结果截图](docs/assets/quickstart.png)
 
